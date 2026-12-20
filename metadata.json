@@ -1,0 +1,6 @@
+{
+  "name": "Varsity",
+  "description": "Live college sports scoreboard, play-by-play game summaries, and full NCAA team schedules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,73 @@
+<resources>
+    <string name="app_name">Varsity</string>
+    <string name="app_tagline">NCAA LIVE SCORES &amp; SCHEDULES</string>
+
+    <!-- Navigation -->
+    <string name="nav_scores">Scores</string>
+    <string name="nav_teams">Teams</string>
+    <string name="nav_following">Following</string>
+
+    <!-- Sports -->
+    <string name="sport_ncaam">Men\'s Hoops</string>
+    <string name="sport_ncaaf">Football</string>
+    <string name="sport_ncaaw">Women\'s Hoops</string>
+    <string name="sport_hockey">Ice Hockey</string>
+    <string name="sport_baseball">Baseball</string>
+
+    <!-- Scoreboard -->
+    <string name="filter_all">All Games</string>
+    <string name="filter_live">Live Now</string>
+    <string name="filter_top25">Top 25</string>
+    <string name="filter_following">My Teams</string>
+    <string name="status_live">LIVE</string>
+    <string name="status_final">FINAL</string>
+    <string name="status_upcoming">UPCOMING</string>
+    <string name="label_today">Today</string>
+    <string name="label_auto_refresh">Auto-refreshing</string>
+    <string name="action_refresh">Refresh scores</string>
+    <string name="action_toggle_theme">Toggle dark or light theme</string>
+    <string name="action_back">Navigate back</string>
+    <string name="action_prev_day">Previous day</string>
+    <string name="action_next_day">Next day</string>
+    <string name="action_retry">Try Again</string>
+    <string name="action_view_schedule">View Schedule</string>
+
+    <!-- Teams & Schedules -->
+    <string name="search_teams_hint">Search schools, mascots, or abbreviations…</string>
+    <string name="clear_search">Clear search</string>
+    <string name="follow_team">Follow team</string>
+    <string name="unfollow_team">Unfollow team</string>
+    <string name="schedule_upcoming">Upcoming Games</string>
+    <string name="schedule_completed">Completed Results</string>
+    <string name="schedule_live">Live Now</string>
+    <string name="label_home">vs</string>
+    <string name="label_away">\@</string>
+    <string name="label_neutral">vs (N)</string>
+    <string name="label_season_record">Season Record</string>
+    <string name="label_standing">Conference</string>
+    <string name="label_venue">Venue</string>
+    <string name="label_broadcast">TV</string>
+
+    <!-- Game Detail -->
+    <string name="game_detail_title">Game Center</string>
+    <string name="section_linescore">Scoring Summary</string>
+    <string name="section_leaders">Game Leaders</string>
+    <string name="section_team_stats">Team Comparison</string>
+    <string name="section_game_info">Matchup Info</string>
+    <string name="label_total">T</string>
+    <string name="label_team">TEAM</string>
+
+    <!-- Empty & Error States -->
+    <string name="empty_games_title">No Games Scheduled</string>
+    <string name="empty_games_subtitle">Try switching dates, changing the filter, or selecting another college sport above.</string>
+    <string name="empty_following_title">Build Your Varsity Board</string>
+    <string name="empty_following_subtitle">Star your favorite NCAA schools in the Teams tab to pin their live games and upcoming schedules here.</string>
+    <string name="empty_teams_title">No Matching Schools</string>
+    <string name="empty_teams_subtitle">Try searching by university name, mascot, or abbreviation.</string>
+    <string name="empty_schedule_title">No Schedule Posted</string>
+    <string name="empty_schedule_subtitle">Season schedule data is not currently posted for this team.</string>
+    <string name="error_network_title">Unable to Reach Scoreboard</string>
+    <string name="error_network_subtitle">Check your internet connection and tap below to refresh live college sports data.</string>
+    <string name="btn_browse_teams">Browse Teams</string>
+    <string name="cd_stadium_banner">Nighttime college stadium floodlights</string>
+</resources>
